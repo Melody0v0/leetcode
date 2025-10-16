@@ -1,0 +1,7 @@
+{
+  "problem_id": "0082",
+  "problem_name": "tree-of-infinite-souls",
+  "difficulty": "Easy",
+  "compile_flags": ["-std=c++17", "-O2"],
+  "timeout": 5
+}

@@ -1,0 +1,7 @@
+{
+  "problem_id": "0239",
+  "problem_name": "sliding-window-maximum",
+  "difficulty": "Easy",
+  "compile_flags": ["-std=c++17", "-O2"],
+  "timeout": 5
+}

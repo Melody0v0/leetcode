@@ -1,0 +1,7 @@
+{
+  "problem_id": "PROBLEM_ID",
+  "problem_name": "PROBLEM_NAME",
+  "difficulty": "Easy",
+  "compile_flags": ["-std=c++17", "-O2"],
+  "timeout": 5
+}
